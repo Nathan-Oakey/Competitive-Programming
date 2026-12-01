@@ -1,0 +1,1 @@
+print(1 - pow(1 - ((pow(1 - float(input()), int(input())))), int(input())))
