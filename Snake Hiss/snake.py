@@ -1,0 +1,1 @@
+print(f"Hiss{'s' * (int(input()) - 1)}!")
